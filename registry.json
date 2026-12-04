@@ -1,0 +1,24 @@
+{
+  "trips": [
+    {
+      "id": "caesarea-2-days",
+      "uid": "06a6f047-020b-4caa-a548-c918b5dab743",
+      "title": "Caesarea in 2 Days",
+      "country": "IL",
+      "city": "Caesarea",
+      "file": "trips/test-trips/caesarea-2-days.json",
+      "created": "2026-12-04T12:00:00Z",
+      "changed": "2026-12-04T12:00:00Z"
+    },
+    {
+      "id": "haifa-3-days",
+      "uid": "33166070-9e72-45fd-8641-45c2bc5a8d63",
+      "title": "Haifa in 3 Days",
+      "country": "IL",
+      "city": "Haifa",
+      "file": "trips/test-trips/haifa-3-days.json",
+      "created": "2026-12-04T12:00:00Z",
+      "changed": "2026-12-04T12:00:00Z"
+    }
+  ]
+}
