@@ -1,7 +1,7 @@
 {
   "formatVersion": "3.0",
   "iconSetVersion": "1.0",
-  "revision": 1,
+  "revision": 2,
   "uid": "33166070-9e72-45fd-8641-45c2bc5a8d63",
   "id": "haifa-3-days",
   "title": "Haifa in 3 Days",
@@ -12,7 +12,7 @@
     "timezone": "Asia/Jerusalem"
   },
   "created": "2026-12-04T12:00:00Z",
-  "changed": "2026-12-04T12:00:00Z",
+  "changed": "2026-12-06T23:00:00Z",
   "copyright": "© 2026 The Trip Map authors",
   "license": "CC-BY-4.0",
   "credits": [
@@ -27,8 +27,8 @@
     {
       "id": "leonardo-plaza",
       "name": "Leonardo Plaza Haifa",
-      "lat": 32.795,
-      "lng": 34.955,
+      "lat": 32.804884,
+      "lng": 34.956734,
       "icon": "home",
       "address": "10 David Elazar St, Haifa",
       "desc": "The hotel, on the beach. Location approximate, as in every public trip.",
@@ -38,8 +38,8 @@
     {
       "id": "cafe-masada",
       "name": "Café Masada",
-      "lat": 32.8085,
-      "lng": 34.9895,
+      "lat": 32.809469,
+      "lng": 34.993818,
       "icon": "breakfast",
       "address": "Masada St, Haifa",
       "desc": "Neighbourhood café on Masada Street, good for a relaxed breakfast.",
@@ -111,8 +111,8 @@
     {
       "id": "fattoush",
       "name": "Fattoush",
-      "lat": 32.82,
-      "lng": 34.99,
+      "lat": 32.819405,
+      "lng": 34.989891,
       "icon": "dinner",
       "address": "38 Ben Gurion Blvd, Haifa",
       "desc": "Arab cuisine in an old stone house with a garden, below the Bahá'í Gardens.",
@@ -268,8 +268,8 @@
     {
       "id": "rail-bat-galim",
       "name": "Haifa Bat Galim railway station",
-      "lat": 32.8295,
-      "lng": 34.9855,
+      "lat": 32.83034,
+      "lng": 34.981759,
       "icon": "railway",
       "address": "HaHagana Ave, Haifa",
       "desc": "Station at the south edge of Bat Galim, a short walk from the cable car and the seafront.",
@@ -278,8 +278,8 @@
     {
       "id": "rail-hashmona",
       "name": "Haifa Center HaShmona railway station",
-      "lat": 32.8205,
-      "lng": 35.0035,
+      "lat": 32.822302,
+      "lng": 34.997363,
       "icon": "railway",
       "address": "67 Haatzmaut St, Haifa",
       "desc": "Downtown station next to the port's passenger terminal.",
@@ -319,8 +319,8 @@
     {
       "id": "taxi-hotel",
       "name": "Taxis at the hotel entrance",
-      "lat": 32.7955,
-      "lng": 34.9555,
+      "lat": 32.804884,
+      "lng": 34.956734,
       "icon": "bus",
       "address": "10 David Elazar St, Haifa",
       "desc": "Taxis can be called to, or found at, the hotel's main entrance.",

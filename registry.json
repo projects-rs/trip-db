@@ -8,7 +8,7 @@
       "city": "Barcelona",
       "file": "trips/europe/spain/barcelona/barcelona-6-days.json",
       "created": "2026-12-06T19:15:00Z",
-      "changed": "2026-12-06T21:30:00Z"
+      "changed": "2026-12-06T23:00:00Z"
     },
     {
       "id": "caesarea-2-days",
@@ -28,7 +28,7 @@
       "city": "Haifa",
       "file": "trips/test-trips/haifa-3-days.json",
       "created": "2026-12-04T12:00:00Z",
-      "changed": "2026-12-04T12:00:00Z"
+      "changed": "2026-12-06T23:00:00Z"
     }
   ]
 }
