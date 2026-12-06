@@ -1,0 +1,1584 @@
+{
+  "formatVersion": "3.0",
+  "iconSetVersion": "1.0",
+  "revision": 1,
+  "uid": "f5c1f1d5-9d42-43de-945a-1523e903ee2f",
+  "id": "barcelona-6-days",
+  "title": "Barcelona in 6 Days",
+  "subtitle": "Gaudí, old town, art, markets, food and nights",
+  "place": {
+    "country": "ES",
+    "city": "Barcelona",
+    "timezone": "Europe/Madrid"
+  },
+  "created": "2026-12-06T19:15:00Z",
+  "changed": "2026-12-06T21:30:00Z",
+  "copyright": "© 2026 The Trip Map authors",
+  "license": "CC-BY-4.0",
+  "credits": [
+    "The Trip Map authors"
+  ],
+  "start": {
+    "lat": 41.3905,
+    "lng": 2.1735,
+    "zoom": 14
+  },
+  "sites": [
+    {
+      "id": "sagrada",
+      "name": "Sagrada Família",
+      "lat": 41.40363,
+      "lng": 2.174356,
+      "icon": "architecture",
+      "address": "Carrer de Mallorca 401, Barcelona",
+      "desc": "Gaudí's basilica. Book ahead, ideally with the towers; allow 2-2.5 hours. Our score: 10/10.",
+      "url": "https://sagradafamilia.org",
+      "hours": {
+        "mon": "09:00-20:00",
+        "tue": "09:00-20:00",
+        "wed": "09:00-20:00",
+        "thu": "09:00-20:00",
+        "fri": "09:00-20:00",
+        "sat": "09:00-18:00",
+        "sun": "10:30-20:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "sant-pau",
+      "name": "Recinte Modernista de Sant Pau",
+      "lat": 41.411707,
+      "lng": 2.17434,
+      "icon": "architecture",
+      "address": "Carrer de Sant Antoni Maria Claret 167, Barcelona",
+      "desc": "Domènech i Montaner's Art Nouveau hospital: mosaics, stained glass and gardens. Quieter than the Gaudí houses; 10 min walk up from the Sagrada Família. Book. Our score: 9/10.",
+      "url": "https://santpaubarcelona.org",
+      "hours": {
+        "mon": "09:30-17:00",
+        "tue": "09:30-17:00",
+        "wed": "09:30-17:00",
+        "thu": "09:30-17:00",
+        "fri": "09:30-17:00",
+        "sat": "09:30-17:00",
+        "sun": "09:30-17:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "casa-batllo",
+      "name": "Casa Batlló",
+      "lat": 41.3917,
+      "lng": 2.164918,
+      "icon": "architecture",
+      "address": "Passeig de Gràcia 43, Barcelona",
+      "desc": "Gaudí's dragon-roofed house; the most theatrical interior. Facade best at dusk. Our score: 9/10.",
+      "url": "https://www.casabatllo.es",
+      "hours": {
+        "mon": "08:30-22:30",
+        "tue": "08:30-22:30",
+        "wed": "08:30-22:30",
+        "thu": "08:30-22:30",
+        "fri": "08:30-22:30",
+        "sat": "08:30-22:30",
+        "sun": "08:30-22:30"
+      },
+      "verified": false
+    },
+    {
+      "id": "casa-amatller",
+      "name": "Casa Amatller",
+      "lat": 41.391643,
+      "lng": 2.165106,
+      "icon": "architecture",
+      "address": "Passeig de Gràcia 41, Barcelona",
+      "desc": "Puig i Cadafalch's stepped-gable house next to Casa Batlló, part of the Block of Discord. Our score: 7/10.",
+      "hours": {
+        "mon": "10:00-19:00",
+        "tue": "10:00-19:00",
+        "wed": "10:00-19:00",
+        "thu": "10:00-19:00",
+        "fri": "10:00-19:00",
+        "sat": "10:00-19:00",
+        "sun": "10:00-19:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "casa-lleo-morera",
+      "name": "Casa Lleó Morera",
+      "lat": 41.391147,
+      "lng": 2.165444,
+      "icon": "architecture",
+      "address": "Passeig de Gràcia 35, Barcelona",
+      "desc": "Domènech i Montaner's corner house, the third building of the Block of Discord. Seen from the street. Our score: 6/10.",
+      "verified": false
+    },
+    {
+      "id": "casa-mila",
+      "name": "Casa Milà - La Pedrera",
+      "lat": 41.395216,
+      "lng": 2.161902,
+      "icon": "architecture",
+      "address": "Passeig de Gràcia 92, Barcelona",
+      "desc": "Gaudí's wave-fronted apartment block; the chimney rooftop is the highlight. Book. Our score: 9/10.",
+      "url": "https://www.lapedrera.com",
+      "hours": {
+        "mon": "09:00-23:00",
+        "tue": "09:00-23:00",
+        "wed": "09:00-23:00",
+        "thu": "09:00-23:00",
+        "fri": "09:00-23:00",
+        "sat": "09:00-23:00",
+        "sun": "09:00-23:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "palau-musica",
+      "name": "Palau de la Música Catalana",
+      "lat": 41.387575,
+      "lng": 2.175313,
+      "icon": "architecture",
+      "address": "Carrer del Palau de la Música 4-6, Barcelona",
+      "desc": "Domènech i Montaner's concert hall, the richest Modernisme interior in the city. Go to an evening concert or take the daytime guided tour. Our score: 10/10.",
+      "url": "https://www.palaumusica.cat",
+      "verified": false
+    },
+    {
+      "id": "park-guell",
+      "name": "Park Güell",
+      "lat": 41.414495,
+      "lng": 2.152695,
+      "icon": "park",
+      "address": "Gràcia, Barcelona",
+      "desc": "Gaudí's hillside park: mosaic terrace, gingerbread pavilions, city views. Timed ticket, book. Our score: 8/10.",
+      "url": "https://parkguell.barcelona",
+      "hours": {
+        "mon": "09:30-17:30",
+        "tue": "09:30-17:30",
+        "wed": "09:30-17:30",
+        "thu": "09:30-17:30",
+        "fri": "09:30-17:30",
+        "sat": "09:30-17:30",
+        "sun": "09:30-17:30"
+      },
+      "verified": false
+    },
+    {
+      "id": "casa-vicens",
+      "name": "Casa Vicens",
+      "lat": 41.403498,
+      "lng": 2.150646,
+      "icon": "architecture",
+      "address": "Carrer de les Carolines 20-26, Barcelona",
+      "desc": "Gaudí's first house: tiles, Moorish arches, rarely crowded. Our score: 8/10.",
+      "url": "https://casavicens.org",
+      "hours": {
+        "mon": "09:00-18:00",
+        "tue": "09:00-18:00",
+        "wed": "09:00-18:00",
+        "thu": "09:00-18:00",
+        "fri": "09:00-18:00",
+        "sat": "09:00-18:00",
+        "sun": "09:00-18:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "cathedral",
+      "name": "Barcelona Cathedral",
+      "lat": 41.383962,
+      "lng": 2.176199,
+      "icon": "holy-place",
+      "address": "Pla de la Seu, Barcelona",
+      "desc": "Gothic cathedral with a cloister full of geese and a rooftop walk. The Christmas fair is right in front. Our score: 8/10.",
+      "hours": {
+        "mon": "09:30-17:45",
+        "tue": "09:30-17:45",
+        "wed": "09:30-17:45",
+        "thu": "09:30-17:45",
+        "fri": "09:30-17:45",
+        "sat": "09:30-17:15",
+        "sun": "14:00-16:30"
+      },
+      "verified": false
+    },
+    {
+      "id": "muhba-placa-del-rei",
+      "name": "Plaça del Rei and MUHBA (City History Museum)",
+      "lat": 41.383923,
+      "lng": 2.177668,
+      "icon": "history",
+      "address": "Plaça del Rei, Barcelona",
+      "desc": "Medieval royal square; under the museum you walk through the streets of Roman Barcino. Our score: 8/10.",
+      "hours": {
+        "tue": "10:00-19:00",
+        "wed": "10:00-19:00",
+        "thu": "10:00-19:00",
+        "fri": "10:00-19:00",
+        "sat": "10:00-19:00",
+        "sun": "10:00-20:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "sant-felip-neri",
+      "name": "Plaça de Sant Felip Neri",
+      "lat": 41.383452,
+      "lng": 2.175054,
+      "icon": "history",
+      "address": "Plaça de Sant Felip Neri, Barcelona",
+      "desc": "Quiet hidden square; the church wall still carries Civil War shrapnel marks. Our score: 7/10.",
+      "hours": "always",
+      "verified": false
+    },
+    {
+      "id": "el-call",
+      "name": "El Call - medieval Jewish quarter (MUHBA El Call)",
+      "lat": 41.382565,
+      "lng": 2.17536,
+      "icon": "history",
+      "address": "Placeta de Manuel Ribé 3, Barcelona",
+      "desc": "Narrow lanes of the medieval Jewish quarter and a small museum on its history. Our score: 7/10.",
+      "hours": {
+        "tue": "10:00-14:00",
+        "wed": "10:00-14:00",
+        "thu": "10:00-14:00",
+        "fri": "10:00-15:00, 16:00-19:00",
+        "sat": "10:00-15:00, 16:00-19:00",
+        "sun": "10:00-14:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "santa-maria-del-pi",
+      "name": "Santa Maria del Pi",
+      "lat": 41.382316,
+      "lng": 2.173779,
+      "icon": "holy-place",
+      "address": "Plaça del Pi 7, Barcelona",
+      "desc": "Gothic church with a huge rose window on a lively little square. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "placa-reial",
+      "name": "Plaça Reial",
+      "lat": 41.380082,
+      "lng": 2.175351,
+      "icon": "history",
+      "address": "Plaça Reial, Barcelona",
+      "desc": "Arcaded square with palms and Gaudí's lampposts; bars and the Jamboree jazz club at night. Our score: 7/10.",
+      "hours": "always",
+      "verified": false
+    },
+    {
+      "id": "picasso",
+      "name": "Picasso Museum",
+      "lat": 41.385271,
+      "lng": 2.180947,
+      "icon": "museum",
+      "address": "Carrer de Montcada 15-23, Barcelona",
+      "desc": "Picasso's early years and the Las Meninas series, in medieval palaces on Montcada. Book a time slot. Our score: 9/10.",
+      "url": "https://museupicasso.bcn.cat",
+      "hours": {
+        "tue": "10:00-19:00",
+        "wed": "10:00-19:00",
+        "thu": "10:00-19:00",
+        "fri": "10:00-19:00",
+        "sat": "10:00-19:00",
+        "sun": "10:00-19:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "santa-maria-del-mar",
+      "name": "Santa Maria del Mar",
+      "lat": 41.383887,
+      "lng": 2.182071,
+      "icon": "holy-place",
+      "address": "Plaça de Santa Maria 1, Barcelona",
+      "desc": "The finest Catalan Gothic church: wide, light and plain. Our score: 9/10.",
+      "hours": {
+        "mon": "10:00-18:00",
+        "tue": "10:00-18:00",
+        "wed": "10:00-18:00",
+        "thu": "10:00-18:00",
+        "fri": "10:00-18:00",
+        "sat": "10:00-18:00",
+        "sun": "13:00-18:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "placa-del-sol",
+      "name": "Plaça del Sol, Gràcia",
+      "lat": 41.401783,
+      "lng": 2.156902,
+      "icon": "history",
+      "address": "Plaça del Sol, Gràcia, Barcelona",
+      "desc": "The heart of Gràcia village: terraces and narrow streets around. Our score: 6/10.",
+      "hours": "always",
+      "verified": false
+    },
+    {
+      "id": "placa-virreina",
+      "name": "Plaça de la Virreina, Gràcia",
+      "lat": 41.404807,
+      "lng": 2.157142,
+      "icon": "history",
+      "address": "Plaça de la Virreina, Gràcia, Barcelona",
+      "desc": "Calm Gràcia square in front of the Sant Joan church. Our score: 6/10.",
+      "hours": "always",
+      "verified": false
+    },
+    {
+      "id": "barceloneta",
+      "name": "Barceloneta seafront promenade",
+      "lat": 41.3811,
+      "lng": 2.193406,
+      "icon": "promenade",
+      "address": "Passeig Marítim de la Barceloneta, Barcelona",
+      "desc": "Seafront walk at sunset; also a good stretch for a morning run. Our score: 7/10.",
+      "hours": "always",
+      "verified": false
+    },
+    {
+      "id": "mnac",
+      "name": "MNAC - National Art Museum of Catalonia",
+      "lat": 41.36844,
+      "lng": 2.15357,
+      "icon": "museum",
+      "address": "Palau Nacional, Parc de Montjuïc, Barcelona",
+      "desc": "Romanesque frescoes, Modernisme and early 20th-century art, and a terrace over the city. Short opening hours on the day we go (see hours): start early. Our score: 9/10.",
+      "url": "https://www.museunacional.cat",
+      "hours": {
+        "tue": "10:00-18:00",
+        "wed": "10:00-18:00",
+        "thu": "10:00-18:00",
+        "fri": "10:00-18:00",
+        "sat": "10:00-18:00",
+        "sun": "10:00-15:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "miro",
+      "name": "Fundació Joan Miró",
+      "lat": 41.36863,
+      "lng": 2.159851,
+      "icon": "museum",
+      "address": "Parc de Montjuïc, Barcelona",
+      "desc": "Miró's colourful works in a white modern building with roof terraces. Option next to MNAC. Our score: 8/10.",
+      "url": "https://www.fmirobcn.org",
+      "hours": {
+        "tue": "10:00-19:00",
+        "wed": "10:00-19:00",
+        "thu": "10:00-19:00",
+        "fri": "10:00-19:00",
+        "sat": "10:00-19:00",
+        "sun": "10:00-19:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "palau-dalmases",
+      "name": "Palau Dalmases - flamenco",
+      "lat": 41.384579,
+      "lng": 2.181587,
+      "icon": "music",
+      "address": "Carrer de Montcada 20, Barcelona",
+      "desc": "Flamenco in a candlelit salon of a 17th-century palace. Early evening show, book. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "jamboree",
+      "name": "Jamboree jazz club",
+      "lat": 41.379681,
+      "lng": 2.175218,
+      "icon": "music",
+      "address": "Plaça Reial 17, Barcelona",
+      "desc": "Cellar jazz and blues club running since 1960; party after the concerts. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "harlem-jazz",
+      "name": "Harlem Jazz Club",
+      "lat": 41.38113,
+      "lng": 2.178395,
+      "icon": "music",
+      "address": "Carrer de la Comtessa de Sobradiel 8, Barcelona",
+      "desc": "Small long-running club: jazz, swing, blues. Our score: 6/10.",
+      "verified": false
+    },
+    {
+      "id": "jazzman",
+      "name": "JazzMan",
+      "lat": 41.401572,
+      "lng": 2.169374,
+      "icon": "music",
+      "address": "Carrer de Roger de Flor 238, Barcelona",
+      "desc": "Classic jazz bar since 1979, vinyl and cocktails. Our score: 6/10.",
+      "verified": false
+    },
+    {
+      "id": "sir-victor-rooftop",
+      "name": "The Rooftop at Sir Victor",
+      "lat": 41.396215,
+      "lng": 2.160968,
+      "icon": "bar",
+      "address": "Carrer del Rosselló 265, Barcelona",
+      "desc": "Cocktails on a rooftop looking at La Pedrera and the Sagrada Família. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "bestiari",
+      "name": "Bestiari",
+      "lat": 41.38531,
+      "lng": 2.182876,
+      "icon": "bar",
+      "address": "Carrer del Rec 49, Barcelona",
+      "desc": "Craft cocktails in metal cups inspired by Catalan folk creatures.",
+      "verified": false
+    },
+    {
+      "id": "mariposa-negra",
+      "name": "Mariposa Negra",
+      "lat": 41.383719,
+      "lng": 2.183099,
+      "icon": "bar",
+      "address": "Plaça de les Olles 4, Barcelona",
+      "desc": "Inventive cocktails served in custom 3D-printed vessels.",
+      "verified": false
+    },
+    {
+      "id": "no-se",
+      "name": "No Sé",
+      "lat": 41.384974,
+      "lng": 2.182794,
+      "icon": "bar",
+      "address": "Passeig del Born 21, Barcelona",
+      "desc": "Lively cocktail bar on the Born strip.",
+      "verified": false
+    },
+    {
+      "id": "dr-stravinsky",
+      "name": "Dr. Stravinsky",
+      "lat": 41.384204,
+      "lng": 2.180666,
+      "icon": "bar",
+      "address": "Carrer dels Mirallers 5, Barcelona",
+      "desc": "Creative cocktails in a lab-like bar, walk-in only. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "fira-santa-llucia",
+      "name": "Fira de Santa Llúcia (Christmas fair)",
+      "lat": 41.384487,
+      "lng": 2.175658,
+      "icon": "market",
+      "address": "Avinguda de la Catedral, Barcelona",
+      "desc": "Presents: Barcelona's oldest Christmas fair, in front of the cathedral. Nativity figures, the caganer, tió logs, decorations, crafts. Our score: 8/10.",
+      "hours": {
+        "mon": "10:00-21:00",
+        "tue": "10:00-21:00",
+        "wed": "10:00-21:00",
+        "thu": "10:00-21:00",
+        "fri": "10:00-21:00",
+        "sat": "10:00-21:00",
+        "sun": "10:00-21:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "fira-nadal-sagrada",
+      "name": "Sagrada Família Christmas fair",
+      "lat": 41.40267,
+      "lng": 2.173183,
+      "icon": "market",
+      "address": "Plaça de la Sagrada Família, Barcelona",
+      "desc": "Presents: craft and Christmas stalls on the square beside the basilica. Our score: 6/10.",
+      "hours": {
+        "mon": "10:00-21:00",
+        "tue": "10:00-21:00",
+        "wed": "10:00-21:00",
+        "thu": "10:00-21:00",
+        "fri": "10:00-21:00",
+        "sat": "10:00-22:00",
+        "sun": "10:00-21:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "port-vell-xmas",
+      "name": "Port Vell Christmas market (Moll de la Fusta)",
+      "lat": 41.379603,
+      "lng": 2.182014,
+      "icon": "market",
+      "address": "Moll de la Fusta, Barcelona",
+      "desc": "Presents and food: Christmas stalls, lights and churros on the harbour front. Our score: 6/10.",
+      "verified": false
+    },
+    {
+      "id": "boqueria",
+      "name": "La Boqueria market",
+      "lat": 41.38174,
+      "lng": 2.171585,
+      "icon": "market",
+      "address": "La Rambla 91, Barcelona",
+      "desc": "Food: the famous market off La Rambla. Busy; eat at a counter bar such as Bar Boqueria or El Quim. Our score: 8/10.",
+      "url": "https://www.boqueria.barcelona",
+      "hours": {
+        "mon": "08:00-20:30",
+        "tue": "08:00-20:30",
+        "wed": "08:00-20:30",
+        "thu": "08:00-20:30",
+        "fri": "08:00-20:30",
+        "sat": "08:00-20:30"
+      },
+      "verified": false
+    },
+    {
+      "id": "santa-caterina",
+      "name": "Mercat de Santa Caterina",
+      "lat": 41.386361,
+      "lng": 2.178157,
+      "icon": "market",
+      "address": "Avinguda de Francesc Cambó 16, Barcelona",
+      "desc": "Food: local market under a wavy, colourful mosaic roof; Roman ruins in the basement. Our score: 8/10.",
+      "hours": {
+        "mon": "07:30-15:30",
+        "tue": "07:30-20:00",
+        "wed": "07:30-15:30",
+        "thu": "07:30-20:00",
+        "fri": "07:30-20:00",
+        "sat": "07:30-15:30"
+      },
+      "verified": false
+    },
+    {
+      "id": "sant-antoni",
+      "name": "Mercat de Sant Antoni",
+      "lat": 41.378636,
+      "lng": 2.162049,
+      "icon": "market",
+      "address": "Carrer del Comte d'Urgell 1, Barcelona",
+      "desc": "Food: restored 1882 iron market, local and relaxed; textile and craft stalls around the outside. Our score: 8/10.",
+      "hours": {
+        "mon": "08:00-20:30",
+        "tue": "08:00-20:30",
+        "wed": "08:00-20:30",
+        "thu": "08:00-20:30",
+        "fri": "08:00-20:30",
+        "sat": "08:00-20:30"
+      },
+      "verified": false
+    },
+    {
+      "id": "concepcio",
+      "name": "Mercat de la Concepció",
+      "lat": 41.395908,
+      "lng": 2.168652,
+      "icon": "market",
+      "address": "Carrer d'Aragó 311 bis, Barcelona",
+      "desc": "Food and flowers: 1888 iron market in the Eixample, known for its flower stalls. Our score: 7/10.",
+      "hours": {
+        "mon": "08:00-15:00",
+        "tue": "08:00-20:00",
+        "wed": "08:00-20:00",
+        "thu": "08:00-20:00",
+        "fri": "08:00-20:00",
+        "sat": "08:00-15:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "llibertat",
+      "name": "Mercat de la Llibertat, Gràcia",
+      "lat": 41.399836,
+      "lng": 2.153578,
+      "icon": "market",
+      "address": "Plaça de la Llibertat 27, Gràcia, Barcelona",
+      "desc": "Food: Gràcia's Modernisme iron market, quiet and local. Our score: 7/10.",
+      "hours": {
+        "mon": "08:00-20:30",
+        "tue": "08:00-20:30",
+        "wed": "08:00-20:30",
+        "thu": "08:00-20:30",
+        "fri": "08:00-20:30",
+        "sat": "08:00-15:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "abaceria",
+      "name": "Mercat de l'Abaceria, Gràcia",
+      "lat": 41.402006,
+      "lng": 2.159311,
+      "icon": "market",
+      "address": "Travessera de Gràcia 186, Barcelona",
+      "desc": "Food: busy neighbourhood market; cheeses and cured meats. Our score: 7/10.",
+      "hours": {
+        "mon": "08:00-14:30, 17:00-20:30",
+        "tue": "08:00-14:30, 17:00-20:30",
+        "wed": "08:00-14:30, 17:00-20:30",
+        "thu": "08:00-14:30, 17:00-20:30",
+        "fri": "08:00-20:30",
+        "sat": "08:00-15:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "ninot",
+      "name": "Mercat del Ninot",
+      "lat": 41.387851,
+      "lng": 2.15432,
+      "icon": "market",
+      "address": "Carrer de Mallorca 133, Barcelona",
+      "desc": "Food: modern restored market with tasting bars; very local. Our score: 7/10.",
+      "hours": {
+        "mon": "08:00-20:00",
+        "tue": "08:00-20:00",
+        "wed": "08:00-20:00",
+        "thu": "08:00-20:00",
+        "fri": "08:00-20:00",
+        "sat": "08:00-20:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "barceloneta-market",
+      "name": "Mercat de la Barceloneta",
+      "lat": 41.380367,
+      "lng": 2.189222,
+      "icon": "market",
+      "address": "Plaça del Poeta Boscà 1, Barcelona",
+      "desc": "Food: small seaside market with tapas bars, mornings only. Our score: 6/10.",
+      "hours": {
+        "mon": "07:30-14:00",
+        "tue": "07:30-14:00",
+        "wed": "07:30-14:00",
+        "thu": "07:30-14:00",
+        "fri": "07:30-14:00",
+        "sat": "07:30-14:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "encants",
+      "name": "Els Encants flea market",
+      "lat": 41.400985,
+      "lng": 2.186356,
+      "icon": "market",
+      "address": "Carrer de los Castillejos 158, Barcelona",
+      "desc": "Other: big flea market under a mirrored roof; vintage, antiques, fabrics, jewellery. Our score: 7/10.",
+      "hours": {
+        "mon": "09:00-20:00",
+        "wed": "09:00-20:00",
+        "fri": "09:00-20:00",
+        "sat": "09:00-20:00"
+      },
+      "verified": false
+    },
+    {
+      "id": "egg-lab",
+      "name": "The Egg Lab",
+      "lat": 41.391513,
+      "lng": 2.172848,
+      "icon": "breakfast",
+      "address": "Carrer del Bruc 33, Barcelona",
+      "desc": "Creative egg dishes and good coffee, near Plaça Urquinaona; opens 07:30 on most days (see hours).",
+      "verified": false,
+      "hours": {
+        "mon": "07:30-16:00",
+        "tue": "07:30-16:00",
+        "wed": "07:30-16:00",
+        "thu": "07:30-16:00",
+        "fri": "07:30-16:00",
+        "sat": "08:30-17:00",
+        "sun": "08:30-17:00"
+      }
+    },
+    {
+      "id": "novela",
+      "name": "Novela",
+      "lat": 41.391367,
+      "lng": 2.175385,
+      "icon": "breakfast",
+      "address": "Carrer d'Ausiàs Marc 31, Barcelona",
+      "desc": "Big breakfasts, pancakes and specialty coffee, 5 min walk, walk-in.",
+      "verified": false
+    },
+    {
+      "id": "brunch-cake-laietana",
+      "name": "Brunch & Cake, Via Laietana",
+      "lat": 41.387269,
+      "lng": 2.17468,
+      "icon": "breakfast",
+      "address": "Via Laietana 54, Barcelona",
+      "desc": "Full breakfasts from 08:00, walk-in, on the way to the old town.",
+      "verified": false
+    },
+    {
+      "id": "brunch-cake-diputacio",
+      "name": "Brunch & Cake, Diputació",
+      "lat": 41.394062,
+      "lng": 2.171486,
+      "icon": "breakfast",
+      "address": "Carrer de la Diputació 329, Barcelona",
+      "desc": "Avocado toast, French toast, pancakes.",
+      "verified": false
+    },
+    {
+      "id": "berry-brunch",
+      "name": "Berry Brunch",
+      "lat": 41.393948,
+      "lng": 2.169182,
+      "icon": "breakfast",
+      "address": "Carrer del Consell de Cent 381, Barcelona",
+      "desc": "Pancakes, shakshuka, eggs Benedict; book ahead.",
+      "verified": false
+    },
+    {
+      "id": "faire-brunch",
+      "name": "Faire. Brunch & Drinks",
+      "lat": 41.395145,
+      "lng": 2.170315,
+      "icon": "breakfast",
+      "address": "Carrer de Girona 81, Barcelona",
+      "desc": "Vegetarian brunch, from 08:30.",
+      "verified": false
+    },
+    {
+      "id": "afecte",
+      "name": "Afecte Brunch",
+      "lat": 41.393713,
+      "lng": 2.165636,
+      "icon": "breakfast",
+      "address": "Carrer de Pau Claris 141, Barcelona",
+      "desc": "Homemade eggs and omelettes near Casa Batlló.",
+      "verified": false
+    },
+    {
+      "id": "brunchit-eixample",
+      "name": "Brunchit Eixample",
+      "lat": 41.396467,
+      "lng": 2.170887,
+      "icon": "breakfast",
+      "address": "Carrer d'Aragó 352, Barcelona",
+      "desc": "Big plates, omelettes and avocado toast, walk-in.",
+      "verified": false
+    },
+    {
+      "id": "nonnas-brunch",
+      "name": "Nonna's Brunch",
+      "lat": 41.383301,
+      "lng": 2.18159,
+      "icon": "breakfast",
+      "address": "Carrer de les Caputxes 4, Barcelona",
+      "desc": "Turkish eggs, salmon toast, French toast, by Santa Maria del Mar.",
+      "verified": false
+    },
+    {
+      "id": "corgi-cafe",
+      "name": "Corgi Café, Gòtic",
+      "lat": 41.384142,
+      "lng": 2.172637,
+      "icon": "breakfast",
+      "address": "Plaça de la Vila de Madrid 4, Barcelona",
+      "desc": "Pancakes and Benedicts, with resident corgis.",
+      "verified": false
+    },
+    {
+      "id": "lato-born",
+      "name": "Lato Born",
+      "lat": 41.389819,
+      "lng": 2.180691,
+      "icon": "breakfast",
+      "address": "Carrer del Davant del Portal Nou 3, Barcelona",
+      "desc": "Latin-American brunch.",
+      "verified": false
+    },
+    {
+      "id": "the-benedict",
+      "name": "The Benedict",
+      "lat": 41.381433,
+      "lng": 2.180227,
+      "icon": "breakfast",
+      "address": "Carrer d'en Gignàs 23, Barcelona",
+      "desc": "Eggs Benedict and huevos rancheros in the Gothic Quarter.",
+      "verified": false
+    },
+    {
+      "id": "billy-brunch-park",
+      "name": "Billy Brunch & Park",
+      "lat": 41.387901,
+      "lng": 2.178703,
+      "icon": "breakfast",
+      "address": "Carrer de Jaume Giralt 53, Barcelona",
+      "desc": "Omelettes, shakshuka, fresh juice by a small park.",
+      "verified": false
+    },
+    {
+      "id": "tartela",
+      "name": "Tartela",
+      "lat": 41.377086,
+      "lng": 2.149699,
+      "icon": "breakfast",
+      "address": "Carrer de Llança 32, Barcelona",
+      "desc": "Catalan breakfast with ham and truffle toast, near Plaça d'Espanya; good before MNAC.",
+      "verified": false
+    },
+    {
+      "id": "cumin-brunch",
+      "name": "Cumin Brunch & Café",
+      "lat": 41.408578,
+      "lng": 2.175763,
+      "icon": "breakfast",
+      "address": "Carrer de los Castillejos 310, Barcelona",
+      "desc": "Full breakfasts from 07:00 near Sant Pau, short taxi to Park Güell.",
+      "verified": false
+    },
+    {
+      "id": "coco-social",
+      "name": "Coco Social House, Gràcia",
+      "lat": 41.405256,
+      "lng": 2.150233,
+      "icon": "breakfast",
+      "address": "Avinguda de la Riera de Cassoles 56, Barcelona",
+      "desc": "Pancakes and scrambles in Gràcia.",
+      "verified": false
+    },
+    {
+      "id": "billy-brunch-bailen",
+      "name": "Billy Brunch, Bailèn",
+      "lat": 41.397699,
+      "lng": 2.169377,
+      "icon": "breakfast",
+      "address": "Carrer de Bailèn 115, Barcelona",
+      "desc": "Classic breakfasts with a garden patio.",
+      "verified": false
+    },
+    {
+      "id": "cal-boter",
+      "name": "Cal Boter",
+      "lat": 41.402192,
+      "lng": 2.162374,
+      "icon": "breakfast",
+      "address": "Carrer de Tordera 62, Gràcia, Barcelona",
+      "desc": "Traditional Catalan fork breakfast (esmorzar de forquilla) and Catalan lunch.",
+      "verified": false
+    },
+    {
+      "id": "gelida",
+      "name": "Gelida",
+      "lat": 41.382959,
+      "lng": 2.156991,
+      "icon": "breakfast",
+      "address": "Carrer de la Diputació 133, Barcelona",
+      "desc": "Old-school Catalan bar, fork breakfasts from early morning. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "xurreria-san-roman",
+      "name": "Xurreria Manuel San Román",
+      "lat": 41.382238,
+      "lng": 2.175115,
+      "icon": "breakfast",
+      "address": "Carrer dels Banys Nous 8, Barcelona",
+      "desc": "Churros and thick hot chocolate, made to order. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "cerveceria-catalana",
+      "name": "Cerveceria Catalana",
+      "lat": 41.392325,
+      "lng": 2.160851,
+      "icon": "lunch",
+      "address": "Carrer de Mallorca 236, Barcelona",
+      "desc": "Busy classic tapas bar, open all day. ~€25 pp. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "taperia-catalana",
+      "name": "Taperia Catalana",
+      "lat": 41.391778,
+      "lng": 2.162868,
+      "icon": "lunch",
+      "address": "Rambla de Catalunya 70, Barcelona",
+      "desc": "Catalan tapas, bravas and grilled scallops. ~€25 pp.",
+      "verified": false
+    },
+    {
+      "id": "gracia-platets",
+      "name": "Gràcia Platets i Bistró",
+      "lat": 41.393017,
+      "lng": 2.168712,
+      "icon": "lunch",
+      "address": "Carrer de Roger de Llúria 49, Barcelona",
+      "desc": "Sharing plates and octopus paella in the Eixample. ~€25 pp.",
+      "verified": false
+    },
+    {
+      "id": "el-xampanyet",
+      "name": "El Xampanyet",
+      "lat": 41.384539,
+      "lng": 2.181679,
+      "icon": "lunch",
+      "address": "Carrer de Montcada 22, Barcelona",
+      "desc": "Historic cava and tapas bar; no bookings, go early. ~€25 pp. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "la-plata",
+      "name": "La Plata",
+      "lat": 41.38041,
+      "lng": 2.180593,
+      "icon": "lunch",
+      "address": "Carrer de la Mercè 28, Barcelona",
+      "desc": "Tiny old bar famous for fried sardines; no bookings. ~€15 pp. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "koska-taberna",
+      "name": "Koska Taberna",
+      "lat": 41.373183,
+      "lng": 2.166025,
+      "icon": "lunch",
+      "address": "Carrer de Blai 8, Barcelona",
+      "desc": "Basque pintxos and tortillas on Carrer Blai. ~€25 pp.",
+      "verified": false
+    },
+    {
+      "id": "tasqueta-blai",
+      "name": "La Tasqueta de Blai",
+      "lat": 41.373244,
+      "lng": 2.165421,
+      "icon": "lunch",
+      "address": "Carrer de Blai 15-17, Barcelona",
+      "desc": "Pick-your-own pintxos bar. ~€20 pp. Our score: 6/10.",
+      "verified": false
+    },
+    {
+      "id": "taverna-el-glop",
+      "name": "Taverna El Glop",
+      "lat": 41.404887,
+      "lng": 2.159544,
+      "icon": "lunch",
+      "address": "Carrer de Sant Lluís 24, Gràcia, Barcelona",
+      "desc": "Catalan grill and paella in a rustic tavern. ~€30 pp. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "la-pepita",
+      "name": "La Pepita",
+      "lat": 41.397963,
+      "lng": 2.161047,
+      "icon": "lunch",
+      "address": "Carrer de Còrsega 343, Barcelona",
+      "desc": "Creative tapas, popcorn ice cream. ~€30 pp. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "santa-gula",
+      "name": "Santa Gula",
+      "lat": 41.397254,
+      "lng": 2.155472,
+      "icon": "lunch",
+      "address": "Plaça de Narcís Oller 3, Barcelona",
+      "desc": "Inventive rice dishes and tapas. ~€35 pp.",
+      "verified": false
+    },
+    {
+      "id": "vivo-tapas",
+      "name": "Vivo Tapas",
+      "lat": 41.395166,
+      "lng": 2.159628,
+      "icon": "lunch",
+      "address": "Carrer del Rosselló 255, Barcelona",
+      "desc": "Art Nouveau room, elevated tapas.",
+      "verified": false
+    },
+    {
+      "id": "local-tapas",
+      "name": "Local Tapas",
+      "lat": 41.387623,
+      "lng": 2.160211,
+      "icon": "lunch",
+      "address": "Carrer d'Aribau 37, Barcelona",
+      "desc": "Relaxed modern tapas.",
+      "verified": false
+    },
+    {
+      "id": "la-taperia",
+      "name": "La Taperia",
+      "lat": 41.383764,
+      "lng": 2.178595,
+      "icon": "lunch",
+      "address": "Plaça de l'Àngel 5, Barcelona",
+      "desc": "Pinchos and meatballs by the Gothic Quarter. ~€20 pp.",
+      "verified": false
+    },
+    {
+      "id": "bodega-del-born",
+      "name": "Bodega del Born",
+      "lat": 41.383885,
+      "lng": 2.181382,
+      "icon": "lunch",
+      "address": "Carrer dels Mirallers 14, Barcelona",
+      "desc": "Vermouth and simple tapas, walk-in.",
+      "verified": false
+    },
+    {
+      "id": "quimet-quimet",
+      "name": "Quimet & Quimet",
+      "lat": 41.373947,
+      "lng": 2.165558,
+      "icon": "lunch",
+      "address": "Carrer del Poeta Cabanyes 25, Barcelona",
+      "desc": "Standing-room montaditos and 500 wines; not open every day. Our score: 9/10.",
+      "verified": false
+    },
+    {
+      "id": "la-jabata",
+      "name": "La Jabata",
+      "lat": 41.375748,
+      "lng": 2.166729,
+      "icon": "lunch",
+      "address": "Ronda de Sant Pau 15, Barcelona",
+      "desc": "Sant Antoni gastrobar, famous cheesecake.",
+      "verified": false
+    },
+    {
+      "id": "bar-boqueria",
+      "name": "Bar Boqueria",
+      "lat": 41.381762,
+      "lng": 2.171074,
+      "icon": "lunch",
+      "address": "Mercat de la Boqueria, stalls 218-223, Barcelona",
+      "desc": "Counter bar inside the market: octopus, razor clams, croquetas. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "el-quim",
+      "name": "El Quim de la Boqueria",
+      "lat": 41.381612,
+      "lng": 2.171909,
+      "icon": "lunch",
+      "address": "Mercat de la Boqueria, Barcelona",
+      "desc": "Legendary market counter: fried eggs with baby squid. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "disfrutar",
+      "name": "Disfrutar",
+      "lat": 41.387806,
+      "lng": 2.153188,
+      "icon": "dinner",
+      "address": "Carrer de Villarroel 163, Barcelona",
+      "desc": "The big night: 3 Michelin stars, ~28-course avant-garde menu, ~€255 pp before drinks. Very hard to book. Our score: 10/10.",
+      "url": "https://www.disfrutarbarcelona.com",
+      "verified": false
+    },
+    {
+      "id": "mont-bar",
+      "name": "Mont Bar",
+      "lat": 41.38622,
+      "lng": 2.161686,
+      "icon": "dinner",
+      "address": "Carrer de la Diputació 220, Barcelona",
+      "desc": "Big-night backup: Michelin-starred small plates in a wine-bar setting. Our score: 9/10.",
+      "verified": false
+    },
+    {
+      "id": "angle",
+      "name": "Angle",
+      "lat": 41.38819,
+      "lng": 2.159936,
+      "icon": "dinner",
+      "address": "Carrer d'Aragó 214, Barcelona",
+      "desc": "Big-night backup: seasonal tasting menus, great wine pairing. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "brugarol",
+      "name": "Brugarol",
+      "lat": 41.382757,
+      "lng": 2.1757,
+      "icon": "dinner",
+      "address": "Carrer de Salomó ben Adret 10, Barcelona",
+      "desc": "Big-night backup in the Gothic Quarter: creative tasting menu.",
+      "verified": false
+    },
+    {
+      "id": "atempo",
+      "name": "Atempo",
+      "lat": 41.390978,
+      "lng": 2.152334,
+      "icon": "dinner",
+      "address": "Carrer de Còrsega 200, Barcelona",
+      "desc": "Michelin-starred theatrical tasting menu; a backup for the big night. Our score: 9/10.",
+      "verified": false
+    },
+    {
+      "id": "batea",
+      "name": "Batea",
+      "lat": 41.389058,
+      "lng": 2.167148,
+      "icon": "dinner",
+      "address": "Gran Via de les Corts Catalanes 605, Barcelona",
+      "desc": "Modern seafood: oysters, razor clams, shellfish towers. ~€75-100 pp, book. Our score: 8/10.",
+      "verified": false
+    },
+    {
+      "id": "l-olive",
+      "name": "L'Olivé",
+      "lat": 41.389096,
+      "lng": 2.162683,
+      "icon": "dinner",
+      "address": "Carrer de Balmes 47, Barcelona",
+      "desc": "Classic upscale Catalan, seafood rice and steak tartare. ~€75-100 pp. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "arcano",
+      "name": "Arcano",
+      "lat": 41.384993,
+      "lng": 2.178654,
+      "icon": "dinner",
+      "address": "Carrer dels Mercaders 10, Barcelona",
+      "desc": "Stone-vaulted 17th-century cellar, grilled fish and meat, 5 min from the Palau. ~€75-100 pp, book. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "bornes",
+      "name": "Bornès",
+      "lat": 41.384508,
+      "lng": 2.180248,
+      "icon": "dinner",
+      "address": "Carrer de la Carassa 2, Barcelona",
+      "desc": "Modern Catalan in an old stone room, late kitchen.",
+      "verified": false
+    },
+    {
+      "id": "capet",
+      "name": "Capet",
+      "lat": 41.382198,
+      "lng": 2.179091,
+      "icon": "dinner",
+      "address": "Carrer del Cometa 5, Barcelona",
+      "desc": "Modern Catalan, open kitchen, short tasting menu. ~€75-100 pp, book.",
+      "verified": false
+    },
+    {
+      "id": "gran-viana",
+      "name": "Gran Viana",
+      "lat": 41.37988,
+      "lng": 2.176695,
+      "icon": "dinner",
+      "address": "Carrer dels Escudellers 24, Barcelona",
+      "desc": "Elegant Mediterranean by Plaça Reial, a bit cheaper.",
+      "verified": false
+    },
+    {
+      "id": "carballeira",
+      "name": "Carballeira",
+      "lat": 41.381418,
+      "lng": 2.183114,
+      "icon": "dinner",
+      "address": "Carrer de la Reina Cristina 3, Barcelona",
+      "desc": "Historic seafood house by the port: paellas and shellfish. ~€75-100 pp, book. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "petit-tapas",
+      "name": "Petit Tapas",
+      "lat": 41.380325,
+      "lng": 2.180047,
+      "icon": "dinner",
+      "address": "Carrer Ample 26, Barcelona",
+      "desc": "Cheaper option: creative tapas, duck croquettes.",
+      "verified": false
+    },
+    {
+      "id": "el-nou-ramonet",
+      "name": "El Nou Ramonet",
+      "lat": 41.381768,
+      "lng": 2.187624,
+      "icon": "dinner",
+      "address": "Carrer de Carbonell 5, Barcelona",
+      "desc": "Cheaper option: paella and black rice in Barceloneta. Our score: 7/10.",
+      "verified": false
+    },
+    {
+      "id": "colom",
+      "name": "Colom",
+      "lat": 41.381211,
+      "lng": 2.185536,
+      "icon": "dinner",
+      "address": "Plaça de Pau Vila 1, Barcelona",
+      "desc": "Cheaper option: seafood paella by the port.",
+      "verified": false
+    },
+    {
+      "id": "le-bistro-sensi",
+      "name": "Le Bistro Sensi",
+      "lat": 41.38151,
+      "lng": 2.178919,
+      "icon": "dinner",
+      "address": "Carrer del Regomir 4, Barcelona",
+      "desc": "Cheaper option: French-Spanish tapas, late kitchen. Our score: 7/10.",
+      "verified": false
+    }
+  ],
+  "legends": [
+    {
+      "id": "day",
+      "name": "Day",
+      "entries": [
+        {
+          "id": "day-1",
+          "name": "Day 1",
+          "color": "#E8590C",
+          "sites": [
+            "cerveceria-catalana",
+            "casa-lleo-morera",
+            "casa-amatller",
+            "casa-batllo",
+            "casa-mila",
+            "batea",
+            "sir-victor-rooftop"
+          ]
+        },
+        {
+          "id": "day-2",
+          "name": "Day 2",
+          "color": "#1C7ED6",
+          "sites": [
+            "egg-lab",
+            "sagrada",
+            "fira-nadal-sagrada",
+            "sant-pau",
+            "gracia-platets",
+            "palau-musica",
+            "arcano",
+            "bestiari",
+            "mariposa-negra"
+          ]
+        },
+        {
+          "id": "day-3",
+          "name": "Day 3",
+          "color": "#2F9E44",
+          "sites": [
+            "nonnas-brunch",
+            "cathedral",
+            "fira-santa-llucia",
+            "muhba-placa-del-rei",
+            "sant-felip-neri",
+            "el-call",
+            "santa-maria-del-pi",
+            "el-xampanyet",
+            "picasso",
+            "santa-maria-del-mar",
+            "xurreria-san-roman",
+            "palau-dalmases",
+            "capet",
+            "placa-reial",
+            "jamboree"
+          ]
+        },
+        {
+          "id": "day-4",
+          "name": "Day 4",
+          "color": "#AE3EC9",
+          "sites": [
+            "tartela",
+            "mnac",
+            "miro",
+            "koska-taberna",
+            "barceloneta",
+            "port-vell-xmas",
+            "carballeira"
+          ]
+        },
+        {
+          "id": "day-5",
+          "name": "Day 5",
+          "color": "#F08C00",
+          "sites": [
+            "cumin-brunch",
+            "park-guell",
+            "casa-vicens",
+            "placa-del-sol",
+            "placa-virreina",
+            "llibertat",
+            "taverna-el-glop",
+            "casa-mila",
+            "disfrutar",
+            "jazzman"
+          ]
+        },
+        {
+          "id": "day-6",
+          "name": "Day 6",
+          "color": "#495057",
+          "sites": [
+            "egg-lab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "name": "Type",
+      "entries": [
+        {
+          "id": "architecture",
+          "name": "Architecture",
+          "color": "#7F77DD",
+          "sites": [
+            "sagrada",
+            "sant-pau",
+            "casa-batllo",
+            "casa-amatller",
+            "casa-lleo-morera",
+            "casa-mila",
+            "palau-musica",
+            "park-guell",
+            "casa-vicens",
+            "cathedral",
+            "santa-maria-del-mar",
+            "santa-maria-del-pi"
+          ]
+        },
+        {
+          "id": "art",
+          "name": "Art",
+          "color": "#C2255C",
+          "sites": [
+            "picasso",
+            "mnac",
+            "miro"
+          ]
+        },
+        {
+          "id": "nightlife",
+          "name": "Nightlife / bar",
+          "color": "#1098AD",
+          "sites": [
+            "sir-victor-rooftop",
+            "bestiari",
+            "mariposa-negra",
+            "no-se",
+            "dr-stravinsky",
+            "palau-dalmases",
+            "jamboree",
+            "harlem-jazz",
+            "jazzman",
+            "placa-reial"
+          ]
+        },
+        {
+          "id": "old-town",
+          "name": "Old town",
+          "color": "#A87A3D",
+          "sites": [
+            "cathedral",
+            "muhba-placa-del-rei",
+            "sant-felip-neri",
+            "el-call",
+            "santa-maria-del-pi",
+            "santa-maria-del-mar",
+            "placa-reial",
+            "placa-del-sol",
+            "placa-virreina"
+          ]
+        },
+        {
+          "id": "markets",
+          "name": "Markets",
+          "color": "#2B8A3E",
+          "sites": [
+            "fira-santa-llucia",
+            "fira-nadal-sagrada",
+            "port-vell-xmas",
+            "boqueria",
+            "santa-caterina",
+            "sant-antoni",
+            "concepcio",
+            "llibertat",
+            "abaceria",
+            "ninot",
+            "barceloneta-market",
+            "encants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "name": "Breakfast",
+      "entries": [
+        {
+          "id": "bf-eixample",
+          "name": "Eixample",
+          "color": "#F59F00",
+          "sites": [
+            "egg-lab",
+            "novela",
+            "brunch-cake-laietana",
+            "brunch-cake-diputacio",
+            "berry-brunch",
+            "faire-brunch",
+            "afecte",
+            "brunchit-eixample",
+            "billy-brunch-bailen"
+          ]
+        },
+        {
+          "id": "bf-old-town",
+          "name": "Old town & Born",
+          "color": "#D9480F",
+          "sites": [
+            "nonnas-brunch",
+            "corgi-cafe",
+            "lato-born",
+            "the-benedict",
+            "billy-brunch-park",
+            "xurreria-san-roman"
+          ]
+        },
+        {
+          "id": "bf-gracia",
+          "name": "Gràcia & Sant Pau",
+          "color": "#5C940D",
+          "sites": [
+            "cumin-brunch",
+            "coco-social",
+            "cal-boter"
+          ]
+        },
+        {
+          "id": "bf-catalan",
+          "name": "Catalan fork breakfast",
+          "color": "#862E9C",
+          "sites": [
+            "cal-boter",
+            "gelida",
+            "tartela"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "name": "Lunch",
+      "entries": [
+        {
+          "id": "lu-eixample",
+          "name": "Eixample",
+          "color": "#1971C2",
+          "sites": [
+            "cerveceria-catalana",
+            "taperia-catalana",
+            "gracia-platets",
+            "vivo-tapas",
+            "local-tapas"
+          ]
+        },
+        {
+          "id": "lu-old-town",
+          "name": "Old town & Born",
+          "color": "#E8590C",
+          "sites": [
+            "el-xampanyet",
+            "la-plata",
+            "la-taperia",
+            "bodega-del-born"
+          ]
+        },
+        {
+          "id": "lu-poble-sec",
+          "name": "Poble Sec & Sant Antoni",
+          "color": "#2F9E44",
+          "sites": [
+            "koska-taberna",
+            "tasqueta-blai",
+            "quimet-quimet",
+            "la-jabata"
+          ]
+        },
+        {
+          "id": "lu-gracia",
+          "name": "Gràcia",
+          "color": "#AE3EC9",
+          "sites": [
+            "taverna-el-glop",
+            "la-pepita",
+            "santa-gula",
+            "cal-boter"
+          ]
+        },
+        {
+          "id": "lu-market",
+          "name": "Market counters",
+          "color": "#2B8A3E",
+          "sites": [
+            "bar-boqueria",
+            "el-quim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dinner",
+      "name": "Dinner",
+      "entries": [
+        {
+          "id": "di-big",
+          "name": "Big night (€150+)",
+          "color": "#C92A2A",
+          "sites": [
+            "disfrutar",
+            "mont-bar",
+            "angle",
+            "brugarol",
+            "atempo"
+          ]
+        },
+        {
+          "id": "di-planned",
+          "name": "Planned (€75-100)",
+          "color": "#1864AB",
+          "sites": [
+            "batea",
+            "arcano",
+            "capet",
+            "carballeira"
+          ]
+        },
+        {
+          "id": "di-alt",
+          "name": "Alternatives (€75-100)",
+          "color": "#5F3DC4",
+          "sites": [
+            "l-olive",
+            "bornes",
+            "gran-viana"
+          ]
+        },
+        {
+          "id": "di-cheaper",
+          "name": "Cheaper options",
+          "color": "#868E96",
+          "sites": [
+            "petit-tapas",
+            "el-nou-ramonet",
+            "colom",
+            "le-bistro-sensi"
+          ]
+        }
+      ]
+    }
+  ]
+}

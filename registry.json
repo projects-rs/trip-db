@@ -1,6 +1,16 @@
 {
   "trips": [
     {
+      "id": "barcelona-6-days",
+      "uid": "f5c1f1d5-9d42-43de-945a-1523e903ee2f",
+      "title": "Barcelona in 6 Days",
+      "country": "ES",
+      "city": "Barcelona",
+      "file": "trips/europe/spain/barcelona/barcelona-6-days.json",
+      "created": "2026-12-06T19:15:00Z",
+      "changed": "2026-12-06T21:30:00Z"
+    },
+    {
       "id": "caesarea-2-days",
       "uid": "06a6f047-020b-4caa-a548-c918b5dab743",
       "title": "Caesarea in 2 Days",
