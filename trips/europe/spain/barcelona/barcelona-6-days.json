@@ -12,7 +12,7 @@
     "timezone": "Europe/Madrid"
   },
   "created": "2026-12-06T19:15:00Z",
-  "changed": "2026-12-06T21:30:00Z",
+  "changed": "2026-12-06T23:00:00Z",
   "copyright": "© 2026 The Trip Map authors",
   "license": "CC-BY-4.0",
   "credits": [
@@ -47,8 +47,8 @@
     {
       "id": "sant-pau",
       "name": "Recinte Modernista de Sant Pau",
-      "lat": 41.411707,
-      "lng": 2.17434,
+      "lat": 41.412665,
+      "lng": 2.174336,
       "icon": "architecture",
       "address": "Carrer de Sant Antoni Maria Claret 167, Barcelona",
       "desc": "Domènech i Montaner's Art Nouveau hospital: mosaics, stained glass and gardens. Quieter than the Gaudí houses; 10 min walk up from the Sagrada Família. Book. Our score: 9/10.",
